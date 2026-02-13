@@ -1,0 +1,62 @@
+{
+  "name": "my-config",
+  "version": "1.0.0",
+  "description": "",
+  "main": "commitlint.config.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "ts:check": "tsc --noEmit",
+    "start": "node dist/index.js",
+    "test": "vitest --coverage --run",
+    "test:ui": "vitest --ui",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "prepare": "husky"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^20.4.1",
+    "@commitlint/config-conventional": "^20.4.1",
+    "@eslint/js": "9.39.2",
+    "@types/bcryptjs": "2.4.6",
+    "@types/cors": "2.8.17",
+    "@types/express": "4.17.21",
+    "@types/js-yaml": "4.0.9",
+    "@types/jsonwebtoken": "^9.0.5",
+    "@types/node": "20.19.25",
+    "@types/pg": "8.16.0",
+    "@types/supertest": "^6.0.3",
+    "@types/swagger-ui-express": "4.1.8",
+    "@types/uuid": "10.0.0",
+    "@vitest/coverage-v8": "4.0.15",
+    "@vitest/ui": "4.0.15",
+    "eslint": "9.39.2",
+    "husky": "^9.1.7",
+    "prettier": "^3.8.1",
+    "tsx": "4.7.0",
+    "typescript": "5.4.5",
+    "typescript-eslint": "8.54.0",
+    "vite-tsconfig-paths": "5.1.4",
+    "vitest": "4.0.15",
+    "vitest-mock-extended": "3.1.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HembertD/my-config.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/HembertD/my-config/issues"
+  },
+  "homepage": "https://github.com/HembertD/my-config#readme"
+
+
+}
